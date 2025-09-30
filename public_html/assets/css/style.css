@@ -1,0 +1,81 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+:focus-visible {
+    outline: -webkit-focus-ring-color auto 0px;
+}
+header {
+    background: url(../img/Herro\ Banner.jpg) no-repeat center top ; 
+    background-size: cover;
+    border-radius: 0 0 40px 40px;
+}
+
+.nav-list li{
+    list-style: none;
+    display: inline-block;
+}
+
+.nav-list a{
+    text-decoration: none;
+    color: #103559;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar ul{
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+article.logo{
+    display: flex;
+    align-items: center;
+}
+
+.seccionbusqueda {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: 20px;
+}
+
+
+.seccionbusqueda input{
+    border: 1px solid #fff;
+    padding: 12px 20px 12px 48px; /*arriba derecha abajo izq*/
+    width: 250px;
+    font-size: 14px;
+    border-radius: 46px;
+    background:url(../img/Vector\ busqueda.png) no-repeat #FFFFFF center left;
+    background-position-x: 16px;
+    transition: border-color 0.2s;
+}
+
+.seccionbusqueda input:focus{
+    border: 1px solid  #103559;
+    transition: border-color 0.5s;
+}
+
+.seccionbusqueda a{
+    display: flex;
+    height: 44px;
+    padding: 14px 28px 10px 28px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 57px;
+    background: var(--Primary-Color-Dark-Blue, #003459);
+    color: #FFFFFF;
+    margin-left: 14px;
+}
+
+.texto-destacados h1{
+    
+}
